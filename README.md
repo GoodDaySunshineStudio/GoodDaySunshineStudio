@@ -9,6 +9,9 @@ I build warm, simple web apps when I spot a gap, a need, or a chance for a littl
 - **When It Counts** ([site](https://whenitcounts.health) · [code](https://github.com/GoodDaySunshineStudio/when-it-counts)) — Clear hospital data you can trust. It presents public hospital quality information from the Centers for Medicare & Medicaid Services in plain language.
 - **Good Day Sunshine Studio** ([site](https://gooddaysunshinestudio.com) · [code](https://github.com/GoodDaySunshineStudio/gds-studio-site)) — The home for my projects, built with care, in plain language, and at a human pace.
 - **Good Day Sunshine Kids** *(coming soon)* ([site](https://gooddaysunshinekids.com) · [code](https://github.com/GoodDaySunshineStudio/good-day-sunshine-kids)) — A gentle show for little ones, about ages 3 to 6 — soft stretches, calm feelings check-ins, and shine moments with Lil Sunshine and friends.
+- **States of Midwifery** *(work in progress)* ([site](https://statesofmidwifery.com) · [code](https://github.com/GoodDaySunshineStudio/states-of-midwifery)) — A warm, educational, state-by-state reference that explains how midwifery works in each U.S. state, with official links, in plain language. Not a practitioner directory.
+- **An Afternoon** *(coming soon)* ([site](https://anafternoon.com) · [code](https://github.com/GoodDaySunshineStudio/anafternoon)) — For a little while. In progress.
+
 
 ## Private projects
 
