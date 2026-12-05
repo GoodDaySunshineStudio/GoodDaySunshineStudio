@@ -4,11 +4,11 @@ I build warm, simple web apps when I spot a gap, a need, or a chance for a littl
 
 ## Projects
 
-- **[Visit Wallet](https://visit-wallet.com/?welcome=1)** — A senior-first app. The page you hand the doctor: a patient-kept medical visit record that stays on your device.
-- **[Baton](https://baton.gooddaysunshinestudio.com/?welcome=1)** — A shared notebook for care teams. Pass it on.
-- **[When It Counts](https://whenitcounts.health)** — Clear hospital data you can trust. It presents public hospital quality information from the Centers for Medicare & Medicaid Services in plain language.
-- **[Good Day Sunshine Studio](https://gooddaysunshinestudio.com)** — The home for my projects, built with care, in plain language, and at a human pace.
-- **[Good Day Sunshine Kids](https://gooddaysunshinekids.com)** *(coming soon)* — A gentle show for little ones, about ages 3 to 6 — soft stretches, calm feelings check-ins, and shine moments with Lil Sunshine and friends.
+- **Visit Wallet** ([site](https://visit-wallet.com/?welcome=1) · [code](https://github.com/GoodDaySunshineStudio/visit-wallet)) — A senior-first app. The page you hand the doctor: a patient-kept medical visit record that stays on your device.
+- **Baton** ([site](https://baton.gooddaysunshinestudio.com/?welcome=1) · [code](https://github.com/GoodDaySunshineStudio/baton)) — A shared notebook for care teams. Pass it on.
+- **When It Counts** ([site](https://whenitcounts.health) · [code](https://github.com/GoodDaySunshineStudio/when-it-counts)) — Clear hospital data you can trust. It presents public hospital quality information from the Centers for Medicare & Medicaid Services in plain language.
+- **Good Day Sunshine Studio** ([site](https://gooddaysunshinestudio.com) · [code](https://github.com/GoodDaySunshineStudio/gds-studio-site)) — The home for my projects, built with care, in plain language, and at a human pace.
+- **Good Day Sunshine Kids** *(coming soon)* ([site](https://gooddaysunshinekids.com) · [code](https://github.com/GoodDaySunshineStudio/good-day-sunshine-kids)) — A gentle show for little ones, about ages 3 to 6 — soft stretches, calm feelings check-ins, and shine moments with Lil Sunshine and friends.
 
 ## Private projects
 
